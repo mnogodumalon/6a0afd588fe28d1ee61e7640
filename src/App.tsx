@@ -6,7 +6,6 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import KartensetsPage from '@/pages/KartensetsPage';
 import PokemonKartenPage from '@/pages/PokemonKartenPage';
@@ -17,6 +16,7 @@ import PublicFormSammlungsstatus from '@/pages/public/PublicForm_Sammlungsstatus
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const SammlungsErfassungPage = lazy(() => import('@/pages/intents/SammlungsErfassungPage'));
 // </custom:imports>
 
 export default function App() {
@@ -32,12 +32,13 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="kartensets" element={<KartensetsPage />} />
                 <Route path="pokemon-karten" element={<PokemonKartenPage />} />
                 <Route path="sammlungsstatus" element={<SammlungsstatusPage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/sammlungs-erfassung" element={<Suspense fallback={null}><SammlungsErfassungPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
