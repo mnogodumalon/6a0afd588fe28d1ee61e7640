@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "kartensets",
+      "app_id": "6a0afd396377028ebc5c0896",
+      "path": "/rest/apps/6a0afd396377028ebc5c0896/records",
+      "allowed_fields": [
+        "set_name",
+        "set_code",
+        "erscheinungsjahr",
+        "anzahl_karten",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kartensets — Formular"
+    },
+    {
+      "entity": "pokemon_karten",
+      "app_id": "6a0afd4241d7df82186a38a2",
+      "path": "/rest/apps/6a0afd4241d7df82186a38a2/records",
+      "allowed_fields": [
+        "karten_id",
+        "kartenname",
+        "pokemon_name",
+        "kartentyp",
+        "seltenheit",
+        "beschreibung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Pokemon-Karten — Formular"
+    },
+    {
+      "entity": "sammlungsstatus",
+      "app_id": "6a0afd437e2223e0d94928d9",
+      "path": "/rest/apps/6a0afd437e2223e0d94928d9/records",
+      "allowed_fields": [
+        "anzahl",
+        "zustand",
+        "erwerbsdatum",
+        "kaufpreis",
+        "lagerort",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Sammlungsstatus — Formular"
+    }
+  ]
+}

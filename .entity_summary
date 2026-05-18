@@ -1,0 +1,5 @@
+- Kartensets (kartensets): set_name[string/text], set_code[string/text], erscheinungsjahr[number], anzahl_karten[number], notizen[string/textarea]
+- Pokemon-Karten (pokemon_karten): karten_id[string/text], kartenname[string/text], pokemon_name[string/text], kartentyp[lookup/select], seltenheit[lookup/select], kartenset[applookup/select], beschreibung[string/textarea]
+  → kartenset links to app_id 6a0afd396377028ebc5c0896
+- Sammlungsstatus (sammlungsstatus): anzahl[number], zustand[lookup/select], erwerbsdatum[date/date], kaufpreis[number], lagerort[string/text], notizen[string/textarea], karte[applookup/select]
+  → karte links to app_id 6a0afd4241d7df82186a38a2
